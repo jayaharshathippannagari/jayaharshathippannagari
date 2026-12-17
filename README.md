@@ -1,4 +1,4 @@
-# Hi, I'm Jaya Harsha 👋
+# Hi, I'm JayaHarsha Vardhan Reddy Thippannagari👋
 
 ### Software Engineer | Java Backend Developer
 
