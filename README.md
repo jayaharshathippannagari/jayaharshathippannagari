@@ -1,30 +1,39 @@
 # Hi, I'm Jaya Harsha 👋
 
-### Java Backend Developer | Spring Boot | REST APIs
+### Software Engineer | Java Backend Developer
 
-I enjoy building backend applications and learning how reliable systems work. My focus is on writing clear Java code, designing APIs, and working with databases.
+I build and maintain backend applications with Java and Spring Boot, with a focus on REST APIs, microservices, and distributed systems. I enjoy solving problems, learning new technologies, and building reliable applications.
+
+## 💼 Professional Experience
+
+**Software Engineer — Achala IT Solutions**  
+📍 Hyderabad, India | 📅 June 2025 – Present
+
+- Develop backend services and REST APIs using Java and Spring Boot.
+- Work with microservices, Keycloak, KrakenD, and Hazelcast.
+- Collaborate on code reviews, troubleshooting, and Agile development.
+- Use AI-assisted development tools alongside testing and peer review.
 
 ## 🛠️ Tech Stack
 
-**Languages:** Java · SQL  
-**Backend:** Spring Boot · Spring Framework · Spring Data JPA · Hibernate · REST APIs  
-**Database:** MySQL  
-**Tools:** Git · GitHub · Maven · Docker
-
-## 🚀 Featured Projects
-
-### [Office Pool](https://github.com/jayaharshathippannagari/office-pool)
-A work-in-progress Java and Spring Boot project exploring a company-focused ride-sharing system. The repository currently includes domain entities and data access repositories.
-
-### [Developer Portfolio](https://github.com/jayaharshathippannagari/my-portfolio)
-A responsive personal portfolio built with React and Vite to present my background, skills, and projects.
+- ☕ **Languages:** Java, SQL
+- 🌱 **Frameworks:** Spring Boot, Spring MVC, Hibernate, Spring Data JPA
+- 🏗️ **Architecture:** Microservices, RESTful APIs, KrakenD API Gateway
+- ⚡ **Caching & distributed systems:** Hazelcast, distributed caching
+- 🎨 **Frontend:** React
+- 🗄️ **Databases:** MySQL, PostgreSQL
+- ☁️ **Cloud & DevOps:** AWS (EC2, S3), Docker, CI/CD
+- 🤖 **AI-assisted development:** Claude Code, GitHub Copilot, Google Antigravity
+- 🔐 **Security:** Keycloak, RBAC, JWT
+- 🧰 **Tools:** Git, Maven, Gradle
+- 🤝 **Methodology:** Agile / Scrum
 
 ## 🌱 Currently Exploring
 
-- Building backend applications with Java and Spring Boot
-- Data persistence with Spring Data JPA and MySQL
-- Microservices, security, and application deployment
+- Backend application design and distributed systems
+- Application security and deployment practices
+- AI-assisted development and developer productivity
 
-## 🤝 Let's Connect
+## 📫 Let's Connect
 
 [LinkedIn](https://www.linkedin.com/in/jayaharsha-vardhan-reddy-thippannagari-1a9546216) · [GitHub](https://github.com/jayaharshathippannagari)
