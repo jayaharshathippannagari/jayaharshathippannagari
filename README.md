@@ -17,10 +17,10 @@ I build and maintain backend applications with Java and Spring Boot, with a focu
 ## 🛠️ Tech Stack
 
 - ☕ **Languages:** Java, SQL
-- 🌱 **Frameworks:** Spring Boot, Spring MVC, Hibernate, Spring Data JPA
+- 🌱 **Frameworks:** Spring Boot, Spring MVC, Hibernate, Spring Data JPA, Quarkus
 - 🏗️ **Architecture:** Microservices, RESTful APIs, KrakenD API Gateway
 - ⚡ **Caching & distributed systems:** Hazelcast, distributed caching
-- 🎨 **Frontend:** React
+- 🎨 **Frontend & mobile:** React, Flutter, BLoC
 - 🗄️ **Databases:** MySQL, PostgreSQL
 - ☁️ **Cloud & DevOps:** AWS (EC2, S3), Docker, CI/CD
 - 🤖 **AI-assisted development:** Claude Code, GitHub Copilot, Google Antigravity
